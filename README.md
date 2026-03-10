@@ -94,7 +94,7 @@ Enter your choice:
 ## 🔑 Default Master Password
 
 ```
-BoniSecretKey123
+MolaChauke
 ```
 
 > ⚠️ To change it: hash your new password with `EncryptionUtil.hashPassword("yourPassword")` and replace the hash in `Main.java` → `MASTER_PASSWORD_HASH`
